@@ -150,3 +150,9 @@ dialog[open]{animation:dialog-in 220ms ease-out both;}
 
 /* v1.9: expense totals and simultaneous shop/content subtotals */
 .stats-heading{margin:12px 0}.stats-heading h1{margin:0}.stats-heading button{min-height:36px;padding:6px 12px;font-size:12px}.stats-hero{margin-top:14px;min-height:135px}.stats-hero .total{overflow-wrap:anywhere}.stats-note{font-size:12px;line-height:1.6;margin:10px 0 16px}.stats-breakdown{margin:14px 0}.stats-subtotal{display:flex;justify-content:space-between;align-items:center;padding-top:12px;gap:10px;font-size:13px}.stats-subtotal strong{font-variant-numeric:tabular-nums;font-size:16px}.stats-breakdown .composition-number strong{white-space:normal}
+
+/* v2.0: real brand icon, identical across visual themes. */
+header strong.moneylog-brand{display:inline-flex;align-items:center;gap:9px;min-width:0;white-space:nowrap}
+html[data-theme] header strong.moneylog-brand:before,header strong.moneylog-brand:before{content:none;display:none}
+header strong.moneylog-brand img{display:block;width:36px;height:36px;flex:0 0 36px;object-fit:contain;filter:drop-shadow(0 2px 4px #0003)}
+@media(max-width:420px){header strong.moneylog-brand img{width:32px;height:32px;flex-basis:32px}}
