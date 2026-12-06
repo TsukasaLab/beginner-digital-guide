@@ -38,3 +38,13 @@ footer a{color:#486b8c;text-decoration:none}footer a:hover{text-decoration:under
 .tool-status.developing{background:#fff6df;color:#946300;border-color:#f0d492}
 
 .route-icon svg,.account-icon svg,.meal-icon svg{fill:none;stroke:currentColor;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+
+/* ホーム画面の全ツール一覧 */
+.home-tool-grid .tool-home-card{min-height:146px}
+.home-tool-grid .tool-home-card em{font-style:normal}
+.home-tool-grid .status-development em{color:#936000}
+.home-tool-grid .status-planned em{color:#667c90}
+.all-tools-link{margin:18px 0 0;text-align:right}
+.all-tools-link a{display:inline-block;color:#0e66b7;font-weight:750;text-underline-offset:4px}
+@media(min-width:800px){.home-tools .section-title{align-items:baseline}}
+@media(max-width:650px){.home-tools .section-title{align-items:flex-start;flex-direction:column;gap:3px}}
